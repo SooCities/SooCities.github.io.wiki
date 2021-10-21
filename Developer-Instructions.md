@@ -1,5 +1,3 @@
-_Please, keep in mind this is a work in progress, I will try to change this instructions as little as possible._
-
 In order to create a project page, please follow these steps:
 
 First, create a file with extension **.md**. Use a nice name such as **manoeuvres.md** or **news-from-home.md**
@@ -42,4 +40,3 @@ Place the images in the folder **`/assets/images`**.
 
 Commit and push to your branch.
 
-Thanks!!!
